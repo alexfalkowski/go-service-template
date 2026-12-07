@@ -5,6 +5,7 @@ log: reports/nonnative.log
 processes:
   - name: server
     go:
+      tools: [cover]
       output: reports
       executable: ../go-service-template
       command: server
