@@ -3,8 +3,8 @@ module github.com/alexfalkowski/go-service-template/v2
 go 1.27.0
 
 require (
-	github.com/alexfalkowski/go-health/v2 v2.45.0
-	github.com/alexfalkowski/go-service/v4 v4.5.0
+	github.com/alexfalkowski/go-health/v2 v2.45.1
+	github.com/alexfalkowski/go-service/v4 v4.6.0
 	github.com/alexfalkowski/go-signal/v2 v2.2.0
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
